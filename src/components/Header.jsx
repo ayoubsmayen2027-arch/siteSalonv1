@@ -27,6 +27,10 @@ export default function Header() {
         <a className="btn btn-gold nav-cta" href={wa("Bonjour, je voudrais un renseignement.")} target="_blank" rel="noreferrer">
           WhatsApp
         </a>
+         <a className="brand" href="https://sitesalondecoart-two.vercel.app/" aria-label={SHOP.name}>
+        <img src="logo-icon.svg" alt="" />
+        <span>{SHOP.name}</span>
+      </a>
       </nav>
     </header>
   );
